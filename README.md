@@ -84,7 +84,7 @@ I work across the full stack — Angular and React frontends, Node.js backends, 
 
 | | |
 |---|---|
-| 🕐 Years shipping software | **<!--START_YEARS-->12<!--END_YEARS-->+** |
+| 🕐 Years shipping software | **13+** |
 | ⚡ Airflow pipeline speedup | **80%+** |
 | 🚀 Deploy time reduction | **~40%** |
 | 🔍 Search latency reduction | **~90%** |
